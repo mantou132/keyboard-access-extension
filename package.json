@@ -1,0 +1,13 @@
+{
+  "name": "keyboard-access-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser extension that injects DuoyunUI <dy-keyboard-access> into every webpage.",
+  "scripts": {
+    "build": "bun build src/entry.js --outfile=keyboard-access.bundle.js --format=iife --target=browser --minify"
+  },
+  "dependencies": {
+    "@mantou/gem": "^2.3.3",
+    "duoyun-ui": "^2.3.2"
+  }
+}

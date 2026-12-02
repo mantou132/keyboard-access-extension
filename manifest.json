@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "DuoyunUI Keyboard Access",
+  "version": "1.0.0",
+  "description": "在每个网页注入 DuoyunUI 的 <dy-keyboard-access>（按 f 触发键盘访问）",
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["keyboard-access.bundle.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
